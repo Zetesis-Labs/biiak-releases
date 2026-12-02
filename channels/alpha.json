@@ -1,10 +1,10 @@
 {
-  "version": "0.1.0-alpha.22",
+  "version": "0.1.0-alpha.24",
   "notes": "Biiak: consulta los cambios de esta versión en GitHub Releases.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOWQ2TEhqelhBeWhuUlVMVTEwK1cyWk1WRlJCeXY5WkVTSHpKVlBVaEI5YWJ2WEZTTkhJUnc0YjhKMUJsVzVVQ05VbVdPQmJHaFoyWUFhZythcVB1UU82Sm5GaGJlRndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjIwNzc4CWZpbGU6QmlpYWtfMC4xLjAtYWxwaGEuMjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4wLWFscGhhLjIyCnh3Qm5hUGlsZ3JEMUY2YVJtMHBMajZOck1HNG1tcTdRSEtoYk03K253cGNLSlNWNFEvaG1KU0h6NkkxTTF5MlNsQS91K0c2T3owWGpGUTFnSHRlU0RnPT0K",
-      "url": "https://github.com/Zetesis-Labs/biiak-releases/releases/download/v0.1.0-alpha.22/Biiak_0.1.0-alpha.22_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUOWQ2TEhqelhBeWorL1VVaHZIZFZjVUF0TEk1bVRza3czajRSYlA2ODVSc21FVzAwcTRqZ3c5b1BjQnBZZUtmNlFnMmw4Nmd6SGp6UE1aS0lVNHllbnhOdlQyODFjNndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQzMzEzCWZpbGU6QmlpYWtfMC4xLjAtYWxwaGEuMjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4wLWFscGhhLjI0CnNsTjdmWVErL0JBOThzSjZIZnp4TXJObDRsQUJuNkdPV3FZZFp1ZTYwUTd6N3QzTENCTThNcHRVZisrZVYxNUJJYks5UGJtdUZWcFRWd25COWlzOEFnPT0K",
+      "url": "https://github.com/Zetesis-Labs/biiak-releases/releases/download/v0.1.0-alpha.24/Biiak_0.1.0-alpha.24_x64-setup.exe"
     }
   }
 }
